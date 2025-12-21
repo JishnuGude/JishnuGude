@@ -1,5 +1,5 @@
 # 💫 About Me:
-CS undergrad who builds clean web stuff, tinkers with Arduino, and blends tech with video editing & filmmaking. I’m big on good UI, smooth animations, and cinematic visuals that tell a story.<br><br>I enjoy working at the intersection of engineering and creativity — writing code by day, cutting timelines and color-grading by night.<br><br>I talk code, cameras, and Formula 1 — Lewis Hamilton is the GOAT, Ferrari is an emotional investment, and Merc is a lifestyle choice.<br><br>Currently learning, always tinkering, and debugging with the optimism of a Ferrari fan every race weekend.
+CS undergrad who builds web stuff, tinkers with Arduino, and blends video editing & filmmaking. I’m into good UI, smooth animations, and cinematic visuals that tell a story.<br><br>I enjoy working at the intersection of engineering and creativity — vibing code by day, cutting timelines and color-grading by night.<br><br>I talk/yap cameras, and Formula 1 — Lewis Hamilton is the GOAT, Ferrari is an emotional investment, and Merc is a lifestyle choice.<br><br>Currently learning and debugging with the optimism of a Ferrari fan every race weekend.
 
 
 ## 🌐 Socials:
